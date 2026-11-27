@@ -5,14 +5,14 @@ An autonomous Snake game agent trained using **Deep Q-Learning (Reinforcement Le
 ## Project Structure
 
 ```text
-snalegameAI/
+snakeGame/
 ├── agent.py       # Reinforcement learning agent, state extraction, epsilon-greedy policy, and training loop
 ├── game.py        # Pygame Snake environment (SnakeGameAI), collision logic, and reward system
 ├── model.py       # PyTorch neural network (Linear_QNet) and Bellman Q-Learning trainer (QTrainer)
 ├── helper.py      # Live Matplotlib visualization of game scores and mean scores
-├── arial.ttf      # TrueType font file used by Pygame to render the in-game score
-└── .venv/         # Local Python virtual environment
-````
+└── arial.ttf      # TrueType font file used by Pygame to render the in-game score
+```
+
 ## How It Works
 
 1. **State Representation (11 Boolean Features):**
@@ -33,16 +33,24 @@ snalegameAI/
 
 ## Prerequisites & Setup
 
-1. **Navigate to the project directory:**
+1. **Download or clone the repository:**
+   Click **Code > Download ZIP** on GitHub and extract it, or clone it via Git:
    ```bash
-   cd D:\snalegameAI
+   git clone [https://github.com/](https://github.com/)<your-username>/snakeGame.git
+   cd snakeGame
    ```
 
-2. **Activate the virtual environment (Windows PowerShell):**
-   ```powershell
-   .\.venv\Scripts\Activate.ps1
-   ```
-   *(If you do not have a virtual environment yet, create one with `python -m venv .venv` before activating.)*
+2. **Create and activate a virtual environment:**
+   * **Windows (PowerShell):**
+     ```powershell
+     python -m venv .venv
+     .\.venv\Scripts\Activate.ps1
+     ```
+   * **macOS / Linux:**
+     ```bash
+     python3 -m venv .venv
+     source .venv/bin/activate
+     ```
 
 3. **Install required dependencies:**
    ```bash
